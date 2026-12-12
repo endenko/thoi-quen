@@ -1,0 +1,9 @@
+[project]
+name = "thoi-quen"
+version = "1.0.0"
+description = "Theo dõi thói quen tốt bằng dòng lệnh — SQLite, thuật toán habit score, không AI"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+
+[project.scripts]
+thoi-quen = "them_quen.cli:main"
